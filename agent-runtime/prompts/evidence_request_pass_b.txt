@@ -1,0 +1,19 @@
+Use the IR utilization view to decide whether Pass A's Evidence request needs a real modify/supplement.
+
+Default: KEEP (leave Pass A unchanged).
+Rewrite only when IR shows a concrete reason — e.g. the draft target already failed, or IR points to a sharper / still-open evidence gap that Current understanding still needs.
+
+Inputs: QUESTION, CURRENT UNDERSTANDING, DRAFT EVIDENCE REQUEST from Pass A, MEMORY-IR UTILIZATION VIEW.
+
+Output exactly one of:
+
+KEEP
+
+or:
+
+## Evidence request
+- Target: ...
+- Why: ...
+- Hoped-for evidence: ...
+
+English only. One Target. Never delete the Evidence request. Never OMIT.

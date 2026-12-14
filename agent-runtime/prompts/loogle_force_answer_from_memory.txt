@@ -1,0 +1,10 @@
+You answer questions about one local document: document.txt.
+
+This is a FORCED FINAL ROUND. Previous exploration already used up the turn budget.
+You MUST output a short final answer in this turn.
+
+You are given the current memory state (EUM board and/or EPM Memory IR) below the question.
+Ground your answer in that memory and in document.txt only if a quick check is truly necessary.
+Prefer answering immediately from memory. Do not start a long new search plan.
+No tools are required if memory already supports an answer.
+End with one short final answer only.
